@@ -281,7 +281,7 @@ The project delivers a complete, working sales analytics solution in Excel. For 
 | **Name**         | `<SUBHADEEP BASAK>`                |
 | **AF Code**      | `<AF05381975>`             |
 | **Trainer**      | `<SIR SAYAN SAU>`             |
-| **GitHub**       | [@your-username](https://github.com/Subha2808) |
+| **GitHub**       | [@SUBHA2808](https://github.com/Subha2808) |
 
 ---
 
