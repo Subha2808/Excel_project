@@ -278,10 +278,10 @@ The project delivers a complete, working sales analytics solution in Excel. For 
 
 | Field            | Details                      |
 |------------------|------------------------------|
-| **Name**         | `<Your Name>`                |
-| **AF Code**      | `<Your AF Code>`             |
-| **Trainer**      | `<Trainer Name>`             |
-| **GitHub**       | [@your-username](https://github.com/your-username) |
+| **Name**         | `<SUBHADEEP BASAK>`                |
+| **AF Code**      | `<AF05381975>`             |
+| **Trainer**      | `<SIR SAYAN SAU>`             |
+| **GitHub**       | [@your-username](https://github.com/Subha2808) |
 
 ---
 
